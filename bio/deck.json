@@ -1,0 +1,631 @@
+{
+    "__type__": "Deck",
+    "children": [],
+    "crowdanki_uuid": "11756eca-ad19-11f0-b470-7528614d39f6",
+    "deck_config_uuid": "1175861c-ad19-11f0-b470-7528614d39f6",
+    "deck_configurations": [
+        {
+            "__type__": "DeckConfig",
+            "answerAction": 0,
+            "autoplay": true,
+            "buryInterdayLearning": false,
+            "crowdanki_uuid": "1175861c-ad19-11f0-b470-7528614d39f6",
+            "desiredRetention": 0.9,
+            "dyn": false,
+            "easyDaysPercentages": [
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "fsrsParams5": [],
+            "fsrsParams6": [],
+            "fsrsWeights": [],
+            "ignoreRevlogsBeforeDate": "1970-01-01",
+            "interdayLearningMix": 0,
+            "lapse": {
+                "delays": [
+                    10.0
+                ],
+                "leechAction": 1,
+                "leechFails": 8,
+                "minInt": 1,
+                "mult": 0.0
+            },
+            "maxTaken": 60,
+            "name": "Default",
+            "new": {
+                "bury": false,
+                "delays": [
+                    1.0,
+                    10.0
+                ],
+                "initialFactor": 2500,
+                "ints": [
+                    1,
+                    4,
+                    0
+                ],
+                "order": 1,
+                "perDay": 20
+            },
+            "newGatherPriority": 0,
+            "newMix": 0,
+            "newPerDayMinimum": 0,
+            "newSortOrder": 0,
+            "questionAction": 0,
+            "replayq": true,
+            "rev": {
+                "bury": false,
+                "ease4": 1.3,
+                "hardFactor": 1.2,
+                "ivlFct": 1.0,
+                "maxIvl": 36500,
+                "perDay": 200
+            },
+            "reviewOrder": 0,
+            "secondsToShowAnswer": 0.0,
+            "secondsToShowQuestion": 0.0,
+            "sm2Retention": 0.9,
+            "stopTimerOnAnswer": false,
+            "timer": 0,
+            "waitForAudio": true,
+            "weightSearch": ""
+        }
+    ],
+    "desc": "",
+    "desiredRetention": null,
+    "dyn": 0,
+    "extendNew": 0,
+    "extendRev": 0,
+    "media_files": [],
+    "name": "bio",
+    "newLimit": null,
+    "newLimitToday": null,
+    "note_models": [
+        {
+            "__type__": "NoteModel",
+            "crowdanki_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "css": ".card {\n    font-family: arial;\n    font-size: 20px;\n    line-height: 1.5;\n    text-align: center;\n    color: black;\n    background-color: white;\n}\n",
+            "flds": [
+                {
+                    "collapsed": false,
+                    "description": "",
+                    "excludeFromSearch": false,
+                    "font": "Arial",
+                    "id": -3782247334114502593,
+                    "name": "Front",
+                    "ord": 0,
+                    "plainText": false,
+                    "preventDeletion": false,
+                    "rtl": false,
+                    "size": 20,
+                    "sticky": false,
+                    "tag": null
+                },
+                {
+                    "collapsed": false,
+                    "description": "",
+                    "excludeFromSearch": false,
+                    "font": "Arial",
+                    "id": -5940411175959371380,
+                    "name": "Back",
+                    "ord": 1,
+                    "plainText": false,
+                    "preventDeletion": false,
+                    "rtl": false,
+                    "size": 20,
+                    "sticky": false,
+                    "tag": null
+                }
+            ],
+            "latexPost": "\\end{document}",
+            "latexPre": "\\documentclass[12pt]{article}\n\\special{papersize=3in,5in}\n\\usepackage[utf8]{inputenc}\n\\usepackage{amssymb,amsmath}\n\\pagestyle{empty}\n\\setlength{\\parindent}{0in}\n\\begin{document}\n",
+            "latexsvg": false,
+            "name": "Basic",
+            "originalStockKind": 1,
+            "req": [
+                [
+                    0,
+                    "any",
+                    [
+                        0
+                    ]
+                ]
+            ],
+            "sortf": 0,
+            "tmpls": [
+                {
+                    "afmt": "{{FrontSide}}\n\n<hr id=answer>\n\n{{Back}}",
+                    "bafmt": "",
+                    "bfont": "",
+                    "bqfmt": "",
+                    "bsize": 0,
+                    "did": null,
+                    "id": -3843706875455502189,
+                    "name": "Card 1",
+                    "ord": 0,
+                    "qfmt": "{{Front}}"
+                }
+            ],
+            "type": 0
+        }
+    ],
+    "notes": [
+        {
+            "__type__": "Note",
+            "fields": [
+                "co-",
+                "(Latin) \"with or together with\" ex: cooperate&nbsp;"
+            ],
+            "guid": "Qz88q*&pPJ",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "-plasm",
+                "formed substance, molded (Greek) ex: ctyoplasm"
+            ],
+            "guid": "Jq`V+,a?85",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "apic-",
+                "tip, summit, point (Latin: apex) ex: apical"
+            ],
+            "guid": "xDLmKNg,`A",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "chloro-",
+                "green (Greek) ex: chlorophyll"
+            ],
+            "guid": "G>712.;*|W",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "cort- cortic- (cortex)",
+                "bark, outer covering (Latin cortex)&nbsp;"
+            ],
+            "guid": "Mp}OW:=:2}",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "photo-",
+                "light (Greek) ex: photosynthesis"
+            ],
+            "guid": "u@wDizW{PL",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "bio-",
+                "life (greek bios)"
+            ],
+            "guid": "s>>j[Hcz:>",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "meso-",
+                "middle, in between (greek) mesoderm"
+            ],
+            "guid": "vw1TZCD5rd",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "scler-",
+                "hard, tough (greek)"
+            ],
+            "guid": "Gb=^G~:2~L",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "-phyll-",
+                "leaf (greek)&nbsp;<br>chloro<b>phyll</b>"
+            ],
+            "guid": "H7E_=sWDRS",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "stoma",
+                "mouth, opening (greek)<br>stoma/stomata - pores in the leaf epidermis for gas exchange"
+            ],
+            "guid": "J|r.34ENof",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "-phyte/phyto-",
+                "plant (greek)<br>ex: gametophyte, phytoplankton"
+            ],
+            "guid": "l)F*~$H:Pq",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "-cyte/cyto-",
+                "cell, vessel<br>greek kytos<br>ex:&nbsp;<b>cyto</b>plasm"
+            ],
+            "guid": "c9k(x-;448",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "epi-",
+                "upon, on, over, above<br>greek - epi<br>epidermis"
+            ],
+            "guid": "H_uucid|BC",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "mega-",
+                "large, great<br>greek<br>megaspore"
+            ],
+            "guid": "CkWa+ox&,S",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "derm",
+                "skin<br>greek<br>epidermis"
+            ],
+            "guid": "h%*E[yhon!",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "endo-",
+                "within, inner, inside<br>greek<br>endocrine"
+            ],
+            "guid": "ttB9W+wc.j",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "micro-",
+                "small, tiny<br>greek"
+            ],
+            "guid": "O>6?)^rS4%",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "mono-",
+                "single, alone, one<br>greek"
+            ],
+            "guid": "fvIdR{o-3j",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "di-",
+                "two, double, twice<br>greek"
+            ],
+            "guid": "sjY2Bo;1s{",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "cuti-",
+                "skin&nbsp;<br>latin"
+            ],
+            "guid": "p~Y6?Fbcu<",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "inter-",
+                "between, among<br>latin"
+            ],
+            "guid": "vx$wVhY<eh",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "oo-/ov-",
+                "egg (greek/latin)"
+            ],
+            "guid": "f5B?&~%XqA",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "peri-",
+                "around, about, surrounding<br>greek"
+            ],
+            "guid": "Oez4>NT1=C",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "-fer",
+                "to bear, to carry<br>latin"
+            ],
+            "guid": ",!YV6G|]c",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "hypo-",
+                "under, below<br>greek"
+            ],
+            "guid": "OP+e>0$Gd2",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "-gen-",
+                "origin, creation, birth<br>greek"
+            ],
+            "guid": "A`E~TH;3AH",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "trans-",
+                "across, through, beyond<br>latin"
+            ],
+            "guid": "cwHdb.)}SK",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "neutr-",
+                "neutral, balanced, not one or the other<br>latin"
+            ],
+            "guid": "h.4t$Kn|J(",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "-trop-",
+                "nourishing, feeding, influenced by, changing, responding, turning<br>greek"
+            ],
+            "guid": "r{kTL}cx[H",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "cambium",
+                "exchange<br>latin"
+            ],
+            "guid": "Qy@Dz}!Qbr",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "angio-",
+                "vessel<br>greek"
+            ],
+            "guid": "dnwP`ta*7-",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "apo-",
+                "away from, off<br>greek"
+            ],
+            "guid": "c<~~C^_u[)",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "-phore",
+                "bearing, carrying, bringing<br>greek<br>(color-bearer)"
+            ],
+            "guid": "u08}%3|A,0",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "pneuma",
+                "air, breath<br>greek"
+            ],
+            "guid": "kDQ=w6|oz.",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "-some",
+                "body&nbsp;<br>greek"
+            ],
+            "guid": "LcFX{m~lg+",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "mito-",
+                "thread<br>greek"
+            ],
+            "guid": "zJP,hB|p0(",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "-osis",
+                "process, condition<br>greek"
+            ],
+            "guid": "AvUV<|$<8U",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "-gam-/-gamy-",
+                "marriage, union<br>greek"
+            ],
+            "guid": "J66T(Dqsdc",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "-kary-",
+                "nut, kernel<br>greek"
+            ],
+            "guid": "N@H|c:4`#l",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "viridi-",
+                "green<br>latin"
+            ],
+            "guid": "tV*Nt%&&IO",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "tracheo-",
+                "rough/windpipe<br>greek"
+            ],
+            "guid": "MU/ba+ygqk",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "bryo-",
+                "moss<br>greek"
+            ],
+            "guid": "zYjj:_jlWJ",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "pterid-",
+                "wing, feather, fern<br>greek"
+            ],
+            "guid": "z_(KT*`R6Z",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "sperm-",
+                "seed<br>greek"
+            ],
+            "guid": "D`1oN5cJpb",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "sporo-",
+                "that which is sown&nbsp;<br>greek"
+            ],
+            "guid": "ls$xgn*_V*",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "eu-",
+                "true, good, well<br>greek"
+            ],
+            "guid": "wgvv(r[#0y",
+            "note_model_uuid": "1175bf60-ad19-11f0-b470-7528614d39f6",
+            "tags": []
+        }
+    ],
+    "reviewLimit": null,
+    "reviewLimitToday": null
+}
